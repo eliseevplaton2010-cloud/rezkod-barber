@@ -31,7 +31,6 @@
 .razor-frame{height:310px;max-width:440px}.razor-poster{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none}.razor-frame .pole-help{z-index:2}@media(max-width:600px){.razor-frame{height:270px;max-width:360px}}
 
 .razor-frame:has(.razor-poster) .pole-help{display:none}.razor-poster{max-width:100%;object-fit:contain}
-/* Prevent the decorative diagonal tape from widening the document on phones. */
 html,body,#root{max-width:100%;overflow-x:clip}
 @supports not (overflow:clip){html,body{overflow-x:hidden}}
 @media(max-width:600px){.hero h1{font-size:clamp(35px,10.5vw,64px)}.hero h1 span{max-width:100%}.service>div:first-child{min-width:0}.service h3{overflow-wrap:anywhere}.look-detail .pill{max-width:100%}}
@@ -43,8 +42,6 @@ html,body,#root{max-width:100%;overflow-x:clip}
 .razor-turntable canvas,.razor-turntable .razor-poster{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;pointer-events:none}
 .razor-frame:has(.razor-turntable[data-ready=true]) .pole-help{display:flex}
 .razor-frame canvas{touch-action:none}.razor-frame .pole-help{max-width:95%}
-
-/* Only the selected screen is mounted; navigation never scrolls to a hidden section. */
 .site-shell{display:flex;flex-direction:column;min-height:100svh}
 .page-main{flex:1;min-width:0;animation:page-in .3s ease-out both}
 @keyframes page-in{from{opacity:.55;transform:translateY(7px)}to{opacity:1;transform:none}}
@@ -59,8 +56,6 @@ html,body,#root{max-width:100%;overflow-x:clip}
 .spin-toggle{display:block;margin:5px auto 0;border:1px solid #ffffff25;background:transparent;color:var(--muted);font-size:12px;padding:5px 13px;border-radius:20px;line-height:1.4}
 .spin-toggle:hover,.spin-toggle:focus-visible{color:var(--green);border-color:var(--green)}
 @media(max-width:600px){.home-page .hero{min-height:calc(100svh - 66px)}.home-page .hero-inner{min-height:650px}.menu-button span{font-size:10px}.sub-page .price-section{min-height:calc(100svh - 66px)}.header-actions{gap:10px}}
-
-/* Mobile: keep the graffiti sticker in the negative space left of the portrait. */
 @media(max-width:600px){
   .hero-tag{left:6%;right:auto;top:10%;bottom:auto;font-size:clamp(22px,6.8vw,32px);width:max-content;transform:rotate(-9deg)}
 }
